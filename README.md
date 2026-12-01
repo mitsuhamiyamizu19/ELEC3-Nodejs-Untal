@@ -88,6 +88,8 @@ All files are stored in the `files/` folder. Use file names only; folder paths a
 - **N2:** [n2_ss.png](set1/n2-calculator/screenshots/n2_ss.png)
 - **N3:** [n3_ss1.png](set1/n3-file-manager/screenshots/n3_ss1.png), [n3_ss2.png](set1/n3-file-manager/screenshots/n3_ss2.png)
 
+Set 1 review changes are tracked on the `set1` branch.
+
 ## Set 2 Activities
 
 N4, N5, and N6 are separate servers that each use port 8000. Run only one of them at a time. There is currently no combined Set 2 server or root `package.json`.
