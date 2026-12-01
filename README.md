@@ -148,3 +148,5 @@ Use Postman or Thunder Client to test the five students endpoints. The server lo
 - [n6_ss5.png](set2/n6-middleware/screenshots/n6_ss5.png)
 - [n6_ss6.png](set2/n6-middleware/screenshots/n6_ss6.png)
 
+Set 2 review changes are tracked on the `set2` branch.
+
