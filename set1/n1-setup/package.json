@@ -1,0 +1,18 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "Node.js and npm project setup exercise",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "YOUR NAME",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.11"
+  }
+}
